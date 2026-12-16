@@ -7,6 +7,7 @@
 An original inspired-by DIY candle recipe built only from the public notes
 (rich mahogany, black teakwood, dark oak, frosted lavender), entered in the
 make.fun bounty:
+https://make.fun/bounty/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a
 https://make.fun/c/u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a
 
 Run `python3 main.py` with `MAKEFUN_OUTPUT_DIR` set; it writes `entry.txt`
